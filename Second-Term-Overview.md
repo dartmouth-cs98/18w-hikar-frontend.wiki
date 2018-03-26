@@ -30,8 +30,15 @@
 
 ## Questions
 #### What are some questions that you/users have about direction/features/functionality that could use validation?
+What is the extent to which we want to develop a social network between users? Is interaction limited to annotations, or can/should it be extended to include more features?
+
+How can we improve the aesthetics of the application without limiting ourselves to the Unity Assets Store?
+
+Is it feasible to consider a photo sharing feature alongside an already complex project? In hindsight, it seems of more of a stretch goal.
 
 #### Think of ways that you might validate this: discussion with your team, advice from me, polling the class, asking users, and/or collecting and analyzing usage data. Write down some ideas here.
+
+The best way to validate any questions we may have is to go ahead and build it, then re-evaluate as and when it seems fit. We need to flesh out what we are capable of as a group, which will then allow us to build. Help can be found with Tim, and also by working together with another team in order to clarify Unity concepts and capabilities.
 
 ## Vision
 *Refine your vision.*
