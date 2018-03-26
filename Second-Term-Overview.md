@@ -1,6 +1,6 @@
 ## Project Term 2 Plan and Reflection Worksheet
 
-## Original idea
+## Original Idea
 *Revisit your original goals (check out your project proposal).*
 
 #### What progress did you make towards your original MPV / on your stretch goals?
