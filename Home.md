@@ -1,7 +1,7 @@
 # Hikar
 ### Team Members | CS98 18W
 
-![Image of HikAR](https://octodex.github.com/images/yaktocat.png)
+![Image of HikAR](https://github.com/dartmouth-cs98/18w-hikar-frontend/blob/master/team.JPG)
 
 ## Problem Statement
 
