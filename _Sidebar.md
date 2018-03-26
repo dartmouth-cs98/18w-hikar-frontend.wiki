@@ -16,6 +16,7 @@
 
 ## Mockup
 * [Data Models](Mockup-and-Data-Models#data-models)
+* [Figma](https://www.figma.com/file/LwekOrpRW9xfdXZFhx99Dbbe/HikAR-View-Sketches-v1?redirected=1)
 
 ## User Testing 18W
 * [Introduction](User-Testing-18W#introduction)
