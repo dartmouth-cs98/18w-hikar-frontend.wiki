@@ -1,7 +1,7 @@
 # Hikar
 ### Team Members | CS98 18W
 
-(Insert a Team Photo URL here)
+![Image of HikAR](https://octodex.github.com/images/yaktocat.png)
 
 ## Problem Statement
 
