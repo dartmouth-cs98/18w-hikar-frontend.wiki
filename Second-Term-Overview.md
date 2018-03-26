@@ -5,11 +5,24 @@
 
 #### What progress did you make towards your original MPV / on your stretch goals?
 
+* AR functionality with 2D switching
+* 2D topographic Map based on Geolocation
+* Trail displayed on AR view, using geo-coordinates
+* Annotation functionality- ability to create and drop annotations on the user's location (Barebones)
+* Basic UI
+
 #### How is your project different from what you envisioned?
+
+* We no longer have the AR/2D view switch via gyroscope. It is now on user click.
 
 #### Most importantly, are you still happy with the direction that your project is headed?
 
+* Yes
+
 #### What do you wish had gone differently / are there features you wish you hadn't made or made differently?
+
+* We spent a lot of time actually getting the trail nodes, we needed to hash that part out earlier to avoid getting backed up on more pressing issues.
+* We currently don't have the ability to query nearby trails based on user location.
 
 ## Feedback
 *What feedback from last term do you think is relevant and interesting to incorporate. List your feedback and label them with how they stack up for your vision.*
