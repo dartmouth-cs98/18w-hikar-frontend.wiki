@@ -1,8 +1,6 @@
 ## Project Term 2 Plan and Reflection Worksheet
 
 ## Original Idea
-*Revisit your original goals (check out your project proposal).*
-
 #### What progress did you make towards your original MPV / on your stretch goals?
 
 * AR functionality with 2D switching
@@ -17,7 +15,7 @@
 
 #### Most importantly, are you still happy with the direction that your project is headed?
 
-* Yes
+* Yes, and many of our previous user testers would say we're going in the right direction as well.
 
 #### What do you wish had gone differently / are there features you wish you hadn't made or made differently?
 
@@ -25,15 +23,12 @@
 * We currently don't have the ability to query nearby trails based on user location.
 
 ## Feedback
-*What feedback from last term do you think is relevant and interesting to incorporate. List your feedback and label them with how they stack up for your vision.*
-
-* [critical 🔥]
-* [stretch goal 🍦]
-* [rejected ⛔]
+* Interest in a feature that would allow for historically significant locations to be augmented with annotations (🍦).
+* A strong majority of the users suggested major improvements to the UI components including but not limited to: loading screens, login page, user menus, annotation menu, etc (🍦).
+* Some users indicated that customizability could be important in such a product, being able to choose/upload annotation animations and toggle colors in the AR scene were mentioned as potential points of improvement (🍦).
+* Almost unanimously, users were keen on seeing progress on the ability to query nearby trails (🔥).
 
 ## Questions
-*Think about where the project is headed.*
-
 #### What are some questions that you/users have about direction/features/functionality that could use validation?
 
 #### Think of ways that you might validate this: discussion with your team, advice from me, polling the class, asking users, and/or collecting and analyzing usage data. Write down some ideas here.
