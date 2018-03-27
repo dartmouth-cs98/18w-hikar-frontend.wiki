@@ -1,7 +1,7 @@
 # Hikar
 ### Team Members | CS98 18W
 
-![Image of HikAR](https://github.com/dartmouth-cs98/18w-hikar-frontend/blob/master/team.JPG)
+![Image of HikAR](https://github.com/dartmouth-cs98/18w-hikar-frontend/blob/master/team.png)
 
 ## Problem Statement
 
