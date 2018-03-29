@@ -16,4 +16,5 @@ The app was described by users as "high quality", "useful", "unique", and "pract
 * Almost unanimously, users were keen on seeing progress on the ability to query nearby trails. We discovered that the best way to do this would be to upload trailheads and corresponding coordinates to the backend. Server-side would be more reliable than API calls.
 
 ### Conclusion
-All in all, users seemed impressed with the idea and keen to see further progress on the project. We move forward into the second term with a clear vision of what to implement and focus on for HikAR. 
+All in all, users seemed impressed with the idea and keen to see further progress on the project. We move forward into the second term with a clear vision of what to implement and focus on for HikAR.
+User feedback SurveyMonkey form results here.
