@@ -17,4 +17,6 @@ The app was described by users as "high quality", "useful", "unique", and "pract
 
 ### Conclusion
 All in all, users seemed impressed with the idea and keen to see further progress on the project. We move forward into the second term with a clear vision of what to implement and focus on for HikAR.
-User feedback SurveyMonkey form results here.
+
+### Results
+User feedback SurveyMonkey form results [here](https://www.surveymonkey.com/results/SM-Z72K73Z58).
