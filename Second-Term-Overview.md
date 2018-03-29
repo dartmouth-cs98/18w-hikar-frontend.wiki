@@ -67,5 +67,6 @@ After implementing the main functionality of our application during the first te
 We are going to divide our focus within the group. We will have a group focused on core functionality and Unity development, a group focused on data management and fleshing out the backend, and a group focused on user experience and interface. We will try to hold all sub-groups accountable to their weekly goals, and try to allocate resources (man-hours and debugging) to groups that need it. 
 
 #### What are your next steps?
-1. Create weekly goals for each subgroup and a meeting schedule when we can evaluate the progress of each group. 2. Get every group up to speed on the project as a whole and clarify any confusion that may be had
-3. Establish a deadline where the subgroup goals should end. After that deadline, we will focus on wiring up the project as a harmonious whole. 
+1. Create weekly goals for each subgroup and a meeting schedule when we can evaluate the progress of each group. 2. Get every group up to speed on the project as a whole and clarify any confusion that may be had.
+3. Refactor the code so that the development work flow is optimized.
+4. Establish a deadline where the subgroup goals should end. After that deadline, we will focus on wiring up the project as a harmonious whole. 
