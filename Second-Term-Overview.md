@@ -45,6 +45,8 @@ The best way to validate any questions we may have is to go ahead and build it, 
 
 #### How does the current feedback or user testing change how you think about the direction of the project?
 
+The feedback was encouraging and reaffirming for the most part. The users seemed generally pleased with the project and its potential, though there was some desire 
+
 #### If you were to consider a pivot or adjustment in what the product is, what would it be?
 
 #### In an ideal world if you could build out your project to be anything without any constraints of time or skill what would you want to do? Dream big — you can do more than you think. Try to push yourselves. You will be rewarded for trying something challenging.
