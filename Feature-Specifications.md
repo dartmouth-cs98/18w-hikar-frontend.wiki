@@ -22,6 +22,8 @@ Hikar implements an array of features that personalize and augment your hiking e
   * User-generated points of interest and annotations
   * 3D topographical representation of trails
 
+Discussion among our group resulted in the undertaking of personal user creation and login as a team-wide stretch goal that would help facilitate some of our current MVPs (including personal user tracking, and annotation sharing), as well as set solid groundwork as a base for some of our other stretch goals should we undertake more in the future. This was consolidated by the three of us present (Josh, James, and Dami) as a similar stretch feature that would most benefit the project.
+
 # User Stories
 ### [The Sensationalist](http://app.userforge.com/personas/K4qHhX5CYHeSeBbqT)
 
